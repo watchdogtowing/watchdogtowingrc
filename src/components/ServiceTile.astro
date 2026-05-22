@@ -1,0 +1,42 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<div class="tile">
+  <h3 class="tile-title">{title}</h3>
+  <p class="tile-description">{description}</p>
+</div>
+
+<style>
+  .tile {
+    padding: 2rem;
+    background: var(--paper);
+  }
+
+  .tile:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tile {
+      transition: background 120ms ease, color 120ms ease;
+    }
+  }
+
+  .tile-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .tile-description {
+    margin-bottom: 0.5rem;
+  }
+</style>

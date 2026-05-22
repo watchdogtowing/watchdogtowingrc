@@ -1,0 +1,77 @@
+---
+const phone = '951-837-0279';
+---
+
+<div class="section-rule"></div>
+<section id="contact">
+  <p class="section-label"><span class="digit">04</span> / CONTACT</p>
+  <h2 class="section-header">Get in touch</h2>
+
+  <p class="contact-lead reading-width">Need a tow or roadside help? Call or text anytime, day or night. We're available 24/7.</p>
+
+  <a class="contact-phone" href="tel:9518370279">{phone}</a>
+
+  <div class="contact-details">
+    <div class="detail">
+      <p class="mono detail-label">Location</p>
+      <p>Menifee, CA</p>
+    </div>
+    <div class="detail">
+      <p class="mono detail-label">Hours</p>
+      <p>24 hours a day, 7 days a week</p>
+    </div>
+    <div class="detail">
+      <p class="mono detail-label">Coverage</p>
+      <p>Murrieta, Menifee, Wildomar, Temecula</p>
+    </div>
+  </div>
+
+  <a href="tel:9518370279" class="btn-primary call-btn">Call now: {phone}</a>
+</section>
+
+<style>
+  .contact-lead {
+    margin-bottom: 2rem;
+  }
+
+  .contact-phone {
+    display: inline-block;
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.25rem, 3vw, 2rem);
+    font-weight: 500;
+    margin-bottom: 3rem;
+    word-break: break-all;
+  }
+
+  .contact-details {
+    display: grid;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-bottom: 3rem;
+  }
+
+  @media (min-width: 641px) {
+    .contact-details {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+
+  .detail {
+    padding: 1.5rem;
+    background: var(--paper);
+  }
+
+  .detail-label {
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+
+  .call-btn {
+    font-size: 1.125rem;
+    padding: 1rem 2.5rem;
+  }
+</style>

@@ -1,0 +1,71 @@
+---
+---
+
+<div class="section-rule"></div>
+<section id="watchdogs">
+  <p class="section-label"><span class="digit">03</span> / THE WATCHDOGS</p>
+  <h2 class="section-header">Meet the crew</h2>
+  <div class="dogs">
+    <div class="dog-card">
+      <h3 class="dog-name">Sandy</h3>
+      <p class="mono dog-breed">German Husky · Rescue</p>
+      <p class="dog-bio">Sandy is over 10 years old, adopted as an adult with separation anxiety. She now works full-time protecting the truck and greeting every customer. She's the face of Watchdog Towing.</p>
+    </div>
+    <div class="dog-card">
+      <h3 class="dog-name">Bebo</h3>
+      <p class="mono dog-breed">Chihuahua · Co-pilot</p>
+      <p class="dog-bio">Bebo rides along with the second driver. Small but mighty, and always on watch.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dogs {
+    display: grid;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+
+  @media (min-width: 641px) {
+    .dogs {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .dog-card {
+    padding: 2rem;
+    background: var(--paper);
+  }
+
+  .dog-card:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .dog-card:hover .dog-breed {
+    color: var(--paper);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .dog-card {
+      transition: background 120ms ease, color 120ms ease;
+    }
+    .dog-breed {
+      transition: color 120ms ease;
+    }
+  }
+
+  .dog-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .dog-breed {
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    margin-bottom: 1rem;
+  }
+</style>

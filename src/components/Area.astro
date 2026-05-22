@@ -1,0 +1,101 @@
+---
+---
+
+<div class="section-rule"></div>
+<section id="area">
+  <p class="section-label"><span class="digit">02</span> / SERVICE AREA</p>
+  <h2 class="section-header">Where we operate</h2>
+  <div class="area-grid">
+    <div class="area-card">
+      <h3 class="area-name">Menifee</h3>
+      <p class="mono area-tag">Home base</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Murrieta</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Wildomar</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Temecula</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Lake Elsinore</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Winchester</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Perris</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+    <div class="area-card">
+      <h3 class="area-name">Hemet</h3>
+      <p class="mono area-tag">Full coverage</p>
+    </div>
+  </div>
+  <p class="area-note">24 hour service · Best prices · Shortest wait time</p>
+</section>
+
+<style>
+  .area-grid {
+    display: grid;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-bottom: 2rem;
+  }
+
+  @media (min-width: 641px) {
+    .area-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .area-card {
+    padding: 2rem;
+    background: var(--paper);
+  }
+
+  .area-card:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .area-card:hover .area-tag {
+    color: var(--paper);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .area-card {
+      transition: background 120ms ease, color 120ms ease;
+    }
+    .area-tag {
+      transition: color 120ms ease;
+    }
+  }
+
+  .area-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .area-tag {
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+  }
+
+  .area-note {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+    text-align: center;
+  }
+</style>

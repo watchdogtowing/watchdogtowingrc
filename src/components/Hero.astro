@@ -1,0 +1,121 @@
+---
+---
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1 class="hero-headline">
+        <span class="word">FAST,</span> <span class="word">AFFORDABLE</span><br><span class="word">LOCAL</span> <span class="word">TOWING.</span>
+      </h1>
+      <p class="hero-subhead">24/7 light and medium duty towing, roadside assistance, and motorcycle transport in Murrieta, Menifee, Wildomar, and Temecula.</p>
+      <a href="tel:9518370279" class="btn-primary">Need a tow? Call 951-837-0279</a>
+      <p class="mono hero-secondary">Local owner-operator · No hidden fees · 5/5 on Google</p>
+    </div>
+    <div class="hero-image">
+      <img src="/hero-truck.jpg" alt="Sandy the watchdog sitting in front of the Watchdog Towing truck" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    max-width: none;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+    margin-top: -2.25rem;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    min-height: 80vh;
+  }
+
+  .hero-content {
+    min-width: 0;
+    padding: 6rem 5vw 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .hero-image {
+    overflow: hidden;
+  }
+
+  .hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-headline {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    font-variation-settings: 'opsz' 144, 'SOFT' 0;
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+    margin-bottom: 1.5rem;
+    color: var(--ink);
+  }
+
+  .hero-subhead {
+    font-size: 1.125rem;
+    color: var(--ink-soft);
+    margin-bottom: 2rem;
+    max-width: 50ch;
+  }
+
+  .hero-secondary {
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    margin-top: 1.5rem;
+  }
+
+  .word {
+    display: inline-block;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .word {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: word-reveal 0.4s ease forwards;
+    }
+    .word:nth-child(1) { animation-delay: 0ms; }
+    .word:nth-child(2) { animation-delay: 50ms; }
+    .word:nth-child(3) { animation-delay: 100ms; }
+    .word:nth-child(4) { animation-delay: 150ms; }
+  }
+
+  @keyframes word-reveal {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero {
+      margin-top: 0;
+    }
+
+    .hero-inner {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+
+    .hero-content {
+      padding: 2.5rem 1.5rem;
+    }
+
+    .hero-image {
+      max-height: 350px;
+    }
+  }
+</style>

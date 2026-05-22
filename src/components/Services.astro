@@ -1,0 +1,63 @@
+---
+import ServiceTile from './ServiceTile.astro';
+---
+
+<div class="section-rule"></div>
+<section id="services">
+  <p class="section-label"><span class="digit">01</span> / SERVICES</p>
+  <h2 class="section-header">What we do</h2>
+  <p class="services-intro reading-width">Local owner-operator based in Menifee, CA. No hidden fees, just honest local service.</p>
+  <div class="tiles">
+    <ServiceTile
+      title="Light Duty Towing"
+      description="Small sedans through F-350/3500 pickups. Equipped with dollies for all-wheel drive vehicles. Excludes dually trucks with heavy cargo."
+    />
+    <ServiceTile
+      title="Medium Duty Towing"
+      description="Dually pickups, full-size vans, food trucks, utility trucks, smaller box trucks, and RVs."
+    />
+    <ServiceTile
+      title="Tire Change"
+      description="We'll swap your flat for your spare. Requires a good spare tire and lug nut keys on hand."
+    />
+    <ServiceTile
+      title="Lockout Service"
+      description="Locked out of your vehicle? We'll get you back in. Vehicle cab only."
+    />
+    <ServiceTile
+      title="Fuel Delivery"
+      description="Ran out of gas? We'll bring it to you. 2 gallons gasoline or 5 gallons diesel."
+    />
+    <ServiceTile
+      title="Jump Start"
+      description="Dead battery? We'll get you going again. Up to 3 batteries supported."
+    />
+    <ServiceTile
+      title="Winch Out"
+      description="Stuck in a ditch, mud, or off-road? We'll pull you out safely."
+    />
+    <ServiceTile
+      title="Motorcycle Transport"
+      description="Safe, careful transport for your motorcycle. Proper tie-downs and equipment."
+    />
+  </div>
+</section>
+
+<style>
+  .services-intro {
+    margin-bottom: 3rem;
+  }
+
+  .tiles {
+    display: grid;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+
+  @media (min-width: 641px) {
+    .tiles {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
